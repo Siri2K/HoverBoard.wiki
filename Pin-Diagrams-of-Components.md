@@ -1,5 +1,6 @@
 # Arduino Nano
-![Arduino-Every-Pinout-in-detail](https://user-images.githubusercontent.com/67340683/191057089-995e7093-fd80-464d-9675-241b90a72368.png)
+![f8404f0fac87d112600d5f8e5fb534ced59e8215_2_690x337](https://user-images.githubusercontent.com/67340683/191078540-0bf9a8bf-d055-4d96-a29b-88cecacd8c8d.jpeg)
+
 
 # GP2Y0A21 IR Sensor
 ![GP2Y0A21-pin](https://user-images.githubusercontent.com/67340683/191058094-9446b85d-3f0f-4695-acb2-778e4e005f96.jpg)
